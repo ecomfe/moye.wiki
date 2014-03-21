@@ -1,3 +1,5 @@
+author @chriswong @jinzhubaofu
+
 申请成为Moye库新成员需要满足以下条件：
 
 1. 组件必须是AMD模块，必须满足[AMD模块规范](https://github.com/ecomfe/spec/blob/master/package.md)；
