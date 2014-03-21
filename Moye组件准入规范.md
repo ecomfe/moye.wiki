@@ -5,3 +5,5 @@
 3. CSS编码风格必须满足[CSS编码规范](https://github.com/ecomfe/spec/blob/master/html-and-css-code-style.md)；
 4. 申请者需要提供完整的单测，单测覆盖率必须在`70%`以上；如何编写单测用例请参看moye单测开发指南；
 5. 需要满足PS业务要求，待补充
+
+另外，推荐使用`git flow`来规范分支开发；详情请参看[这篇文章](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)；
