@@ -1,5 +1,6 @@
 author @chriswong @jinzhubaofu
 
+
 ## `moye` 单测环境搭建
 
 `moye` 目前依靠 `grunt` 工具，搭建了基于 [`jasmine`](http://jasmine.github.io/1.3/introduction.html) 和 [`karma`](http://karma-runner.github.io/0.12/index.html) 的单测环境。环境可以通过以下命令搭建：
