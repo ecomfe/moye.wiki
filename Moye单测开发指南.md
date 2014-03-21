@@ -29,6 +29,8 @@ grunt cover
 ```
 报告会被生成到test/coverage下，在浏览器中查看test/coverage/index.html查看结果；
 
+`grunt test` 和 `grunt cover`会在根目录下生成一个 SpecRunner.html，有问题时可以在浏览器中打开这个文件进行调试；
+
 ## 配置测试环境
 
 moye的默认测试环境为[phantonjs](http://phantomjs.org/)；可以通过修改Gruntfile.js中karma的配置来更换测试环境；例如将phantomjs更换为chrome和firefox
