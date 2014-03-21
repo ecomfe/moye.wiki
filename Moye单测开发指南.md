@@ -12,7 +12,7 @@ cd moye && npm install
 
 ## 如何编写单测
 
-`moye` 的单测基于前端测试框架 `jasmine`，版本为1.3。`jasmine` 语法请参看[jasmine入门](http://jasmine.github.io/1.3/introduction.html)；
+`moye` 的单测基于前端测试框架 `jasmine`，版本为1.3。`jasmine` 语法请参看 [jasmine入门](http://jasmine.github.io/1.3/introduction.html)；
 
 单测脚本命名需要符合一定格式：`必须`以 `Spec` 为结尾，若组件名为 `SomeControl.js`, 那么相应的单测脚本名应为`SomeControlSpec.js`。并且放置在 `test/spec` 目录下；
 
@@ -40,7 +40,7 @@ grunt cover
 
 ## 在其他浏览器中测试
 
-`moye` 的默认测试环境为[phantonjs](http://phantomjs.org/)；可以通过修改 `Gruntfile.js` 中 `karma`的配置来更换测试环境；例如将 `phantomjs` 更换为 `chrome` 和 `firefox`
+`moye` 的默认测试环境为[phantomjs](http://phantomjs.org/)；可以通过修改 `Gruntfile.js` 中 `karma`的配置来更换测试环境；例如将 `phantomjs` 更换为 `chrome` 和 `firefox`
 
 ```
 karma: {
