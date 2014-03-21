@@ -2,13 +2,13 @@
 
 ## `moye` 单测环境搭建
 
-`moye` 目前依靠 `grunt` 工具，搭建了基于 `jasmine` 和 `karma` 的单测环境。环境可以通过以下命令搭建：
+`moye` 目前依靠 `grunt` 工具，搭建了基于 [`jasmine`](http://jasmine.github.io/1.3/introduction.html) 和 [`karma`](http://karma-runner.github.io/0.12/index.html) 的单测环境。环境可以通过以下命令搭建：
 
 ```
 git clone https://github.com/ecomfe/moye.git
 cd moye && npm install
 ```
-`注意`：单测的默认是基于 `webkit` 内核的 `phantomjs`，安装过程中可以能出现下载失败、下载速度慢、需要管理员权限等问题。可以在安装依赖前，在 `test/config.js` 中先将浏览器更换为 `chrome`，并移除 `phantomjs` 的依赖。另外，开发机上并没有 `chrome`，还请在本地调试；
+`注意`：单测的默认是基于 `webkit` 内核的 [`phantomjs`](http://phantomjs.org/)，安装过程中可以能出现下载失败、下载速度慢、需要管理员权限等问题。可以在安装依赖前，在 `test/config.js` 中先将浏览器更换为 `chrome`，并移除 `phantomjs` 的依赖。另外，开发机上并没有 `chrome`，还请在本地调试；
 
 ## 如何编写单测
 
@@ -40,7 +40,7 @@ grunt cover
 
 ## 在其他浏览器中测试
 
-`moye` 的默认测试环境为[phantomjs](http://phantomjs.org/)；可以通过修改 `Gruntfile.js` 中 `karma`的配置来更换测试环境；例如将 `phantomjs` 更换为 `chrome` 和 `firefox`
+`moye` 的默认测试环境为 [phantomjs](http://phantomjs.org/)；可以通过修改 `Gruntfile.js` 中 `karma`的配置来更换测试环境；例如将 `phantomjs` 更换为 `chrome` 和 `firefox`
 
 ```
 karma: {
