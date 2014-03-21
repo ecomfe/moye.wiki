@@ -23,7 +23,7 @@ moye的单测基于前端测试框架jasmine，版本为1.3。jasmine语法请�
 grunt test
 ```
 
-生成单测覆盖率报告
+运行单测，并生成单测覆盖率报告
 ```
 grunt cover
 ```
