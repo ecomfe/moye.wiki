@@ -8,7 +8,7 @@ moye目前依靠grunt工具，搭建了基于jasmine-karma的单测环境。环�
 git clone https://github.com/ecomfe/moye.git
 npm install
 ```
-`注意`：单测的默认浏览器是phantomjs，安装过程中可以能出现下载失败、下载速度慢、需要管理员权限等问题；可以在安装依赖前，先将浏览器更换为chrome，并移除phantomjs的依赖；开发机上并没有chrome，还请在本地调试；
+`注意`：单测的默认浏览器是phantomjs，安装过程中可以能出现下载失败、下载速度慢、需要管理员权限等问题。可以在安装依赖前，先将浏览器更换为chrome，并移除phantomjs的依赖。另外，开发机上并没有chrome，还请在本地调试；
 
 ## 如何编写单测
 
