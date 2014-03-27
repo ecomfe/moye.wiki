@@ -8,7 +8,7 @@ author @chriswong @jinzhubaofu
 1. 组件必须是AMD模块，必须满足[AMD模块规范](https://github.com/ecomfe/spec/blob/master/package.md)；
 2. JS编码风格必须满足[JS编码规范](https://github.com/ecomfe/spec/blob/master/javascript-code-style.md)；
 3. CSS编码风格必须满足[CSS编码规范](https://github.com/ecomfe/spec/blob/master/html-and-css-code-style.md)；
-4. 申请者需要提供完整的单测，单测覆盖率必须在`70%`以上；如何编写单测用例请参看[moye单测开发指南](https://github.com/ecomfe/moye/wiki/moye-unit-test-guide.md)；
+4. 申请者需要提供完整的单测，单测覆盖率必须在`70%`以上；如何编写单测用例请参看[moye单测开发指南](moye-unit-test-guide)；
 5. 需要满足PS业务要求，待补充
 
 另外，推荐使用`git flow`来规范分支开发，详情请参看[这篇文章](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)；
