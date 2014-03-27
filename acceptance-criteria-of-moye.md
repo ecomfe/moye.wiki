@@ -1,3 +1,6 @@
+moye组件准入规范
+==============
+
 author @chriswong @jinzhubaofu
 
 申请成为Moye库新成员需要满足以下条件：
