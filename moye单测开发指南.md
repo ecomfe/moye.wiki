@@ -7,9 +7,16 @@ author @chriswong @jinzhubaofu
 
 ```
 git clone https://github.com/ecomfe/moye.git
-cd moye && npm install
+cd moye && sudo npm install
 ```
 `注意`：单测的默认是基于 `webkit` 内核的 [`phantomjs`](http://phantomjs.org/)，安装过程中可以能出现下载失败、下载速度慢、需要管理员权限等问题。可以在安装依赖前，在 `test/config.js` 中先将浏览器更换为 `chrome`，并移除 `phantomjs` 的依赖。另外，开发机上并没有 `chrome`，还请在本地调试。
+
+`解决npm安装过慢` 因为源在国外，可以考虑采用代理安装:
+
+```
+npm config set proxy=http://*.*.*.*:端口
+sudo npm install
+```
 
 ## 如何编写单测
 
