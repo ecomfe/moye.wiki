@@ -27,6 +27,8 @@ sudo npm install
 
 - 单测脚本命名需要符合一定格式：`必须`以 `Spec` 为结尾，若组件名为 `SomeControl.js`, 那么相应的单测脚本名应为`SomeControlSpec.js`。并且放置在 `test/spec` 目录下。
 
+- 每个组件应该基于自己可控范围的 DOM 作操作，避免影响其他组件。在 `afterEach` 中应该调用组件的 `dispose` 方法并移除自己创建的所有 DOM 及事件监听。
+
 ## 如何运行单测
 运行单测
 
