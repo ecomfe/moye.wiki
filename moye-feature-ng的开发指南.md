@@ -1,7 +1,30 @@
 如何开发 Moye 组件
 ==============
 
-一、Moye 目录结构
+### 准备开发
+
+`moye`基于`edp webserver`进行调试, 使用了`est`作为less mixin库, 在`demo`中需要安装一些`npm`包. 因此, 推荐下面的方法来准备开发环境.
+
+```
+cd ~/path/to/moye
+npm install
+bower install
+edp webserver start
+```
+
+其中, edp werbserver请使用1.0.15@beta以上的版本, 使用这个命令来安装
+
+```
+npm install -g edp-webserver@beta
+```
+
+`bower`是一个前端依赖包的管理工具, 可以通过这个命令来安装
+
+```
+npm install -g bower
+```
+
+### Moye 目录结构
 
     ```
     Moye
@@ -21,7 +44,7 @@
 
   **注意：** 所有目录必须使用**`单数`**形式。
 
-二、普通组件
+### 普通组件
 
 1. 继承自组件基类 `Control`，基本结构（必须实现的字段和方法）：
 
@@ -71,23 +94,23 @@
 4. `Control` 中实现的 `dispose` 方法默认作了一些清理，如果绑定了其它 DOM 事件或希望作别的处理，可以自行实现 `dispose` 方法，在方法最后再调用 `this.$parent();`。
     
     
-三、非 UI 类组件
+### 非 UI 类组件
 
 1. 可以参考 `Control`，直接使用 `lib.newClass` 创建。
 2. 如需事件支持，请使用 `Foo.implement(lib.observable)`。
 3. 如需可配置参数，请使用 `Foo.implement(lib.configurable)`;
 
-四、文档注释
+### 文档注释
 
 所有组件，必须有完善的文档注释，遵循 `jsdoc3` 的规范，使用 `grunt jsdoc` 命令生成后验证，务必保证生成正确的 API 文档。可以参考现有组件的注释。
 
-五、编写使用范例
+### 编写使用范例
 
-六、测试
+### 测试
 
 务必完成代码风格、单元测试及代码覆盖率的要求。
 
-七、提交
+### 提交
 
 在代码 Review 没问题后，会合并到公共组件中。
  
