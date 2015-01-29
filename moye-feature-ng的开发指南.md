@@ -3,6 +3,8 @@
 
 ### 准备开发
 
+目前, `moye`的开发分支是`feature/ng`, 请在此分支上进行开发.
+
 `moye`基于`edp webserver`进行调试, 使用了`est`作为less mixin库, 在`demo`中需要安装一些`npm`包. 因此, 推荐下面的方法来准备开发环境.
 
 ```
