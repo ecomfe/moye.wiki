@@ -10,5 +10,5 @@ Moye wiki 索引
 ### 开发指南
 
 + [组件准入规范](acceptance-criteria-of-moye)
-+ [如何开发 Moye 组件](how-to-dev-a-component)
++ [如何开发 Moye 组件](https://github.com/ecomfe/moye/wiki/moye-feature-ng%E7%9A%84%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 + [单测开发指南](moye-unit-test-guide)
