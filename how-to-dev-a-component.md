@@ -41,8 +41,15 @@
         init: function (options) {
         },
         
-        // 渲染组件
-        render: function () {
+        // 初始化控件的DOM结构
+        initStructure: function () {
+        },
+
+        // 初始化控件的事件绑定
+        initEvents: function () {
+        },
+
+        dispose: function () {
         }
         
     });
