@@ -14,6 +14,8 @@ bower install
 edp webserver start
 ```
 
+**请注意**
+
 其中, edp werbserver请使用1.0.15@beta以上的版本, 使用这个命令来安装
 
 ```
