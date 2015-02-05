@@ -48,9 +48,9 @@ npm install -g bower
 
   **注意：** 所有目录必须使用**`单数`**形式。
 
-### 普通组件
+### 组件开发
 
-1. 继承自组件基类 `Control`，基本结构（必须实现的字段和方法）：
+1. 继承自组件基类 `Control`，基本结构（主要字段和方法）：
 
     ```
     var Control = require('./Control');
@@ -74,6 +74,16 @@ npm install -g bower
 
         // 初始化控件的事件绑定
         initEvents: function () {
+        },
+
+        set: function () {
+        },
+
+        // 属性发生变化时对控件进行重绘
+        // 在两种情况下会被触
+        // 1. render
+        // 2. 当propName的值发生变化时, 例如调用`set(propName, propValue)`
+        repaint: function (changes, changeIndex) {
         },
 
         // 毁销控件
