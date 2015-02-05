@@ -76,14 +76,15 @@ npm install -g bower
         initEvents: function () {
         },
 
-        set: function () {
-        },
-
         // 属性发生变化时对控件进行重绘
         // 在两种情况下会被触
         // 1. render
         // 2. 当propName的值发生变化时, 例如调用`set(propName, propValue)`
         repaint: function (changes, changeIndex) {
+        },
+
+        // 设定属性值
+        set: function (propName, propValue) {
         },
 
         // 毁销控件
