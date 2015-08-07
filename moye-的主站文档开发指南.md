@@ -28,6 +28,20 @@
   1. fork 出来的 pen 里边会有一些基础的脚本，比如 jquery 和 esl 和 moye 的主模块（合并版本）。所以 fork 一个现有的 pen 会方便些。这些可以点击 `js` 面板边上的小齿轮来查看。
   2. 现有的 pen 里边可能会带有之前组件的样式，需要打开 `css` 面板边上小齿轮，找到它，把它的组件名，换成你的新组件名就好了。
 
+## 更新导航栏
+
+导航栏的配置是在 `source/_data/nav.yml` 中，新页面只需要在合适的位置上添加上这一段
+
+```yml
+-
+  text: "最佳实践 / best practice"
+  title: "最佳实践 / best practice"
+  link: introduction/best-practice.html
+```
+
+`text` 是显示在导航栏中的文本，`title` 是组件 `markdown` 的 `title`，`link` 是 `_post` 向下的文件路径。
+
+这个 `title` 是用来判断导航条是否被选中。
 
 ## 发布页面
 
