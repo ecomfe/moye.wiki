@@ -34,9 +34,9 @@
 
 ```yml
 -
-  text: "最佳实践 / best practice"
-  title: "最佳实践 / best practice"
-  link: introduction/best-practice.html
+  text: "按钮 / Button"
+  title: "按钮 / Button"
+  link: comopnent/Button.html
 ```
 
 `text` 是显示在导航栏中的文本，`title` 是组件 `markdown` 的 `title`，`link` 是 `_post` 向下的文件路径。
